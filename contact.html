@@ -1,0 +1,124 @@
+<!Doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>My account</title>
+        <style>
+            body{
+                margin: 0;
+                font-family: Arial, Sans-Serif;
+                background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTot2MwY3-y31chRgZ_V8LvNbzywy6_pKG_ta_OWaStAQ&s=10");
+                color: white;
+            }
+            .container{
+                max-width: 400px;
+                margin: 50px;
+                padding: 20px;
+                background: darkcyan;
+                border-radius: 10px;
+            }
+            h1{
+                text-align: center;
+            }
+            form{
+                display: flex;
+                flex-direction: column;
+            }
+            label{
+                margin-top: 10px;
+                margin-bottom: 5px;
+            }
+            input, textarea{
+                padding: 10px;
+                border: none;
+                border-radius: 5px;
+                outline: none;
+            }
+            button{
+                margin-top: 15px;
+                padding: 10px;
+                border: none;
+                background: deeppink;
+                border: solid aqua;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+            button:hover{
+                background: #0ea5e9;
+            }
+            header{
+                 background-color: deeppink;
+            text-align: center;
+            height: 100px;
+            padding: 70px 30px 0px 30px;
+            border: solid cyan;
+            border-radius: 100px 10px 100px 10px;
+            }
+             a {
+            text-decoration: none;
+            font-weight: bolder;
+            color: black;
+             }
+             a:hover {
+            background-color: aqua;
+             }
+             .contact{
+                 text-decoration: none;
+                 text-align: center;
+                 background-color: none;
+             }
+             .btn{
+                 border: none;
+                 background: none;
+             }
+        </style>
+    </head>
+    <body>
+        <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html">Cart</a>
+            <a href="account.html">My account</a>
+            <a href="contact.html">Contact us</a>
+        </nav>
+        </header>
+        <div class="container">
+            <h1>Contact us</h1>
+            <form>
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+                <label for="message">Message</label>
+                <textarea id="message"rows="4" placeholder="Write your message"></textarea>
+                <p id="messages">Click here</p>
+                <button onclick="show()">Send</button>
+                    <p id="messages">Click here</p>
+            </form>
+            </div>
+         <div class="contact">
+             <button type="submit" class="btn">
+            <nav>
+            <a href="https://wa.me/2349165046038/"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4EmmmZaiAqUY_6ck1dkaroD-33r6GUgAViFnBU0Wsug&s=10"width="50" style="border-radius: 30px;">
+            </a>
+            </nav>
+            </button>
+            <button type="submit" class="btn">
+                <nav>
+                <a href="https://www.instagram.com/ona_aesthetics">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOfgKqK3Zoz9uthQcJ-UFUnflTaX-o4gDKC5pm_EoWqQ&s=10"width="50"style="border-radius: 30px;">
+                    </a>
+                </nav>
+                </button>
+            <button type="submit" class="btn">
+                <nav>
+                <a href="https://www.tiktok.com/@ona_aesthetics">
+                       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6-wK-4sLfHyWohtcOx5V7whlfuEbF5fvXVboQZ9SOuQ&s"width="50"style="border-radius: 30px;">
+                        </a>
+                </nav>
+                </button>
+        </div>
+    </body>
+</html>
